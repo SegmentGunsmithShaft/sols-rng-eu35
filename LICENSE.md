@@ -1,4 +1,4 @@
-
+rare Script for sol's rng is the best sol's rng Script, featuring infinite resources and undetectable. Safe and powerful for all your needs.
 
 
 
